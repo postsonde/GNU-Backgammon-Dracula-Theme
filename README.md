@@ -50,4 +50,5 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 
 <p align="center">Made with 💜 for the Backgammon Community.</p>
 
+---
 `[Status: Active | postsonde.github.io | License: GNU GPLv3 | Protocol: Simulated Gemini/Web Hybrid]`
