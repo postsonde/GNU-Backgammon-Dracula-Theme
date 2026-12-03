@@ -1,5 +1,5 @@
 # 🧛 Dracula Theme for GNU Backgammon
-> **⚡ RAW INTERFACE // postsonde·**<br>  
+> **⚡ RAW INTERFACE // postsonde·**
 > A dark, modern, and vibrant color scheme for **GNU Backgammon (gnubg)** inspired by the famous [Dracula Theme](https://draculatheme.com). Give your backgammon matches a sleek, eye-catching, and dark-mode friendly look!
 
 ![Dracula Theme Preview](screenshot.png)
