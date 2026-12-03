@@ -1,10 +1,10 @@
 # 🧛 Dracula Theme for GNU Backgammon
-
-A dark, modern, and vibrant color scheme for **GNU Backgammon (gnubg)** inspired by the famous [Dracula Theme](https://draculatheme.com). Give your backgammon matches a sleek, eye-catching, and dark-mode friendly look!
+> **⚡ RAW INTERFACE // postsonde·**<br>  
+> A dark, modern, and vibrant color scheme for **GNU Backgammon (gnubg)** inspired by the famous [Dracula Theme](https://draculatheme.com). Give your backgammon matches a sleek, eye-catching, and dark-mode friendly look!
 
 ![Dracula Theme Preview](screenshot.png)
 
----
+
 
 ## ✨ Features
 
@@ -42,13 +42,10 @@ Applying the theme is incredibly easy thanks to the XML export:
 
 Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com).
 
-## 📝 License
+## 📄 License
 
-* [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)  **🄯** ![All Lights returned](https://img.shields.io/badge/All%20Lights%20returned-000000) **©** [postsonde](https://postsonde.github.io)
-
----
-
-<p align="center">Made with 💜 for the Backgammon Community.</p>
+* [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)  **🄯** ![All Lights Returned](https://img.shields.io/badge/All%20Lights%20Returned-D4AF37) **©** [postsonde](https://postsonde.github.io)·
 
 ---
-`[Status: Active | postsonde.github.io | License: GNU GPLv3 | Simulated Gemini/Web Hybrid]`
+
+<p align="center"><code>Status: Active | postsonde.github.io | License: GNU GPLv3 | Simulated Gemini/Web Hybrid</code></p>
